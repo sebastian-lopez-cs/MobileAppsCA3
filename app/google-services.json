@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "877739684229",
+    "project_id": "mobileappsca3",
+    "storage_bucket": "mobileappsca3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877739684229:android:88003e44f4d3c82403d4ec",
+        "android_client_info": {
+          "package_name": "com.example.mobileappsca3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQ26mcGBNP9EXhGY0a9zhlke_5-zm88Mc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
