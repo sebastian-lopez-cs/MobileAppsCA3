@@ -3,7 +3,7 @@
 ## Scope
 
 The student confirmed that the lecturer approved more extensive AI assistance.
-ChatGPT assisted with the customer and sensor feature drafts on 10 December 2026.
+ChatGPT assisted with the customer, sensor and balance-validation test drafts on 10 December 2026.
 Keep screenshots of the relevant interactions with the assignment documentation.
 
 ## Files
@@ -45,9 +45,12 @@ Keep screenshots of the relevant interactions with the assignment documentation.
 
 ## Status
 
-Customer and sensor implementation prepared. Build, emulator, runtime and JUnit
-checks remain deferred until implementation is complete, as requested.
-The required JUnit test has not yet been added.
+Local JUnit and debug APK build: PASSED, recorded on 2026-12-10 12:19.
+Balance validation: 8 tests, 0 failures, 0 errors, 0 skipped.
+
+Test file: app/src/test/java/com/example/mobileappsca3/BalanceValidatorTest.kt
+
+Manual customer and sensor checks remain pending.
 
 ## References
 
