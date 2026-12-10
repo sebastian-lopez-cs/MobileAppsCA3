@@ -16,6 +16,8 @@ import com.example.mobileappsca3.ui.theme.MobileAppsCA3Theme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        com.google.firebase.auth.FirebaseAuth.getInstance().signInAnonymously()
+            .addOnCompleteListener { android.util.Log.i("FirebaseCheck", if (it.isSuccessful) "SIGN_IN_OK" else "SIGN_IN_FAILED: ${it.exception?.message}") }
         enableEdgeToEdge()
         setContent {
             MobileAppsCA3Theme {
